@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чёрный клевер — Главная</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Cpath%20d%3D%27M32%2030%20C22%2020%2C%2022%204%2C%2032%2010%20C42%204%2C%2042%2020%2C%2032%2030%20Z%27%20fill%3D%27%230d0d0d%27%20stroke%3D%27%23ff2a2a%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M30%2032%20C20%2022%2C%204%2022%2C%2010%2032%20C4%2042%2C%2020%2042%2C%2030%2032%20Z%27%20fill%3D%27%230d0d0d%27%20stroke%3D%27%23ff2a2a%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M34%2032%20C44%2022%2C%2060%2022%2C%2054%2032%20C60%2042%2C%2044%2042%2C%2034%2032%20Z%27%20fill%3D%27%230d0d0d%27%20stroke%3D%27%23ff2a2a%27%20stroke-width%3D%273%27/%3E%3Cpath%20d%3D%27M32%2032%20Q31%2046%2027%2056%27%20fill%3D%27none%27%20stroke%3D%27%23ff2a2a%27%20stroke-width%3D%274%27/%3E%3C/svg%3E">
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #0b0b0b; color: #f2f2f2; line-height: 1.5; }
+header { background: linear-gradient(180deg, #1a0000, #0d0d0d); border-bottom: 3px solid #e61c24; padding: 20px 15px; text-align: center; }
+.logo { display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; margin-bottom: 15px; }
+.clover-icon { width: 38px; height: 38px; fill: #0d0d0d; stroke: #ff2a2a; stroke-width: 2; filter: drop-shadow(0 0 6px rgba(255, 42, 42, 0.7)); }
+.logo h1 { font-size: 26px; color: #ff2a2a; text-transform: uppercase; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; }
+nav a { color: #fff; text-decoration: none; font-weight: bold; border-bottom: 2px solid transparent; padding-bottom: 3px; }
+nav a:hover, nav a.active { color: #ff2a2a; border-bottom-color: #ff2a2a; }
+main { max-width: 850px; margin: 25px auto; padding: 20px; background: #141414; border: 1px solid #2b0a0a; border-radius: 8px; }
+h2 { color: #ff2a2a; margin: 20px 0 10px; border-bottom: 1px solid #5c0c0c; padding-bottom: 4px; }
+h2:first-child { margin-top: 0; }
+h3 { color: #ff5c5c; margin-bottom: 5px; }
+p, ul { margin-bottom: 10px; }
+ul { margin-left: 20px; }
+.card, .magna-hero, .media-box { background: #1c1c1c; padding: 14px; margin-bottom: 12px; border-left: 4px solid #e61c24; border-radius: 4px; }
+.magna-hero { background: linear-gradient(135deg, #2b0707, #171717); border-left-width: 6px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #3d1212; padding: 8px; text-align: left; }
+th { background: #2e0a0a; color: #ff4d4d; }
+video { width: 100%; max-width: 720px; border-radius: 6px; border: 2px solid #e61c24; margin-top: 8px; }
+audio { width: 100%; max-width: 500px; margin-top: 8px; }
+footer { text-align: center; padding: 15px; color: #777; font-size: 13px; }
+.poster { display: block; width: 100%; max-width: 340px; margin: 15px auto 20px; border-radius: 8px; border: 2px solid #e61c24; box-shadow: 0 0 15px rgba(230, 28, 36, 0.35); }
+html { scroll-behavior: smooth; }
+section + section { margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#home" class="logo">
+            <svg class="clover-icon" viewBox="0 0 64 64">
+<path d="M32 30 C22 20, 22 4, 32 10 C42 4, 42 20, 32 30 Z"/>
+<path d="M30 32 C20 22, 4 22, 10 32 C4 42, 20 42, 30 32 Z"/>
+<path d="M34 32 C44 22, 60 22, 54 32 C60 42, 44 42, 34 32 Z"/>
+                <path d="M32 32 Q31 46 27 56" fill="none" stroke-width="4"/>
+            </svg>
+            <h1>Чёрный клевер</h1>
+        </a>
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#characters">Персонажи</a>
+            <a href="#squads">Отряды</a>
+            <a href="#media">Медиа</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+        <div class="magna-hero">
+            <h2>Магна Свинг</h2>
+            <p>Простолюдин из отряда «Чёрный бык», который доказал: характер и смекалка важнее запаса маны. Его главный подвиг — победа один на один над лидером Тёмной Триады Данте с помощью «Цепи Смертельной Дуэли».</p>
+        </div>
+
+        <h2>О мире магии</h2>
+        <p>В Королевстве Клевер магия решает всё. В 15 лет каждый получает <strong>гримуар</strong> — книгу заклинаний:</p>
+        <ul>
+            <li><strong>3 листа:</strong> вера, надежда, любовь (как у Магны).</li>
+            <li><strong>4 листа:</strong> удача (редкий, как у Юно).</li>
+            <li><strong>5 листов:</strong> дьявол и Антимагия (как у Асты).</li>
+        </ul>
+        </section>
+
+        <section id="characters">
+        <div class="magna-hero">
+            <h2>Персонажи</h2>
+            <p><strong>Магия:</strong> Огонь | <strong>Отряд:</strong> Чёрный бык</p>
+            <p>Прямолинейный боец, обожающий байкерский стиль. Главные техники: <em>Взрывной Огненный Шар</em> и <em>Цепь Смертельной Дуэли</em> (уравнивает ману с врагом 50/50).</p>
+        </div>
+
+        <h2>Другие герои</h2>
+        <div class="card">
+            <h3>Лак Вольтия</h3>
+            <p>Магия молнии. Лучший друг и вечный соперник Магны.</p>
+        </div>
+        <div class="card">
+            <h3>Аста</h3>
+            <p>Антимагия, пятилистный гримуар. Мечтает стать Королём Магов.</p>
+        </div>
+        <div class="card">
+            <h3>Ями Сукэхиро</h3>
+            <p>Капитан «Чёрного быка». Магия тьмы и катана.</p>
+        </div>
+        <div class="card">
+            <h3>Юно</h3>
+            <p>Магия ветра, четырёхлистный гримуар. Гений из «Золотого рассвета».</p>
+        </div>
+        <div class="card">
+            <h3>Ноэль Сильва</h3>
+            <p>Магия воды. Сильная чародейка из королевской семьи.</p>
+        </div>
+        <div class="card">
+            <h3>Зора Идеале</h3>
+            <p>Магия ловушек. Помог Магне создать «Цепь Смертельной Дуэли».</p>
+        </div>
+        </section>
+
+        <section id="squads">
+        <h2>Главные отряды</h2>
+        <div class="table-wrap">
+        <table>
+            <tr><th>Отряд</th><th>Капитан</th><th>Особенность</th></tr>
+            <tr><td><strong>Чёрный бык</strong></td><td>Ями Сукэхиро</td><td>Отряд Магны, поднялся с дна на 2-е место</td></tr>
+            <tr><td><strong>Золотой рассвет</strong></td><td>Уильям Ванджанс</td><td>Элитный отряд дворян и Юно</td></tr>
+            <tr><td><strong>Багровый лев</strong></td><td>Фуэголеон</td><td>Магия огня и честь</td></tr>
+            <tr><td><strong>Серебряный орёл</strong></td><td>Нозель Сильва</td><td>Королевский дом Сильва</td></tr>
+            <tr><td><strong>Голубая роза</strong></td><td>Шарлотта Роузлей</td><td>Сильные чародейки</td></tr>
+        </table>
+        </div>
+        </section>
+
+        <section id="media">
+        <h2>Аудио</h2>
+        <div class="media-box">
+            <h3>Haruka Mirai (Опенинг 1)</h3>
+            <audio controls preload="metadata"><source src="media/opening.mp3" type="audio/mpeg"></audio>
+        </div>
+        <div class="media-box">
+            <h3>Black Catcher (Опенинг 10)</h3>
+            <audio controls preload="metadata"><source src="media/opening2.mp3" type="audio/mpeg"></audio>
+        </div>
+
+        <h2>Видео</h2>
+        <div class="media-box">
+            <h3>Магна Свинг — AMV / Бой</h3>
+            <video controls preload="metadata"><source src="media/trailer.mp4" type="video/mp4"></video>
+        </div>
+        </section>
+    </main>
+
+    <footer>© 2026 Чёрный клевер • Фан-сайт Магны Свинга</footer>
+</body>
+</html>
